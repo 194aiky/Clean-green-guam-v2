@@ -1,0 +1,21 @@
+# Items the owner must confirm before go-live
+
+- home: Tech sheet says "over 2 million installed systems worldwide"; the flyer says "9 million users". Which figure may be published? (Not shown on the site until confirmed.)
+- Photo captions name a place only where the file name did. Please confirm locations and dates, and say if any person, licence plate or shirt with a name/number should be blurred or removed.
+- systems: The flyer says the CEN model is an "approved option for 1/4 acre lots" under PL 37-105 and meets the nitrate-reducing requirement. Confirm exact wording against the official text before publishing.
+- systems: The five process descriptions are plain-language summaries of chamber names from the old Product page. Please have the technical team check each one.
+- systems: The tech sheet drawing labels a 12 inch maximum riser height, but its construction notes say 24 inches. The site uses 24. Which is correct?
+- systems: Paste the "FujiClean OWTS Key Rules and Guidelines" text from the old Product page, or send the flyer/brochure PDFs. We did not guess at the list.
+- specifications: Power use is 1.2 kWh/day for CE5 and CEN5 in the spec table but 1.3 kWh/day in the NSF summary. Both shown as printed. Which to publish?
+- specifications: The tech sheet lists design effluent limits with a symbol that prints as "!" (probably a less-than-or-equal sign). Left out until confirmed.
+- specifications: CEN50 blower details and BOD removal are blank in the source PDFs and show a dash.
+- services: Should Green Tech’s full name, website or contact be shown or linked? We only have the name from the old site.
+- law: Please send the official PL 37-105 / PL 38-7 text or the Governor’s letter, and the exact wording on lot-size rules. We only have the one-line summaries from the old About page.
+- resources: The old site mentions a flyer and a brochure ("View Flyer", "View Brochure"). We were not sent those PDFs.
+- about: May we name David Damian and Dr. Rouse? Is "WERI" described correctly? Do you have a team portrait and bios?
+- events: Event date, time, venue and how to register.
+- tips: Tip text is rewritten from the old page, which had typos. Please check each tip still says what you intend.
+- contact: Privacy wording. Is there a privacy policy to link beside the consent box?
+- contact: Opening hours, and confirm the mobile number is for public use.
+- site: Form endpoint URL from Sedo (data/site.json, formEndpoint).
+- site: Logo vector files, official brand colours, domain access, YouTube video link (unverified, not used).
