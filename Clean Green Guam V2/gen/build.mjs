@@ -214,7 +214,7 @@ const pages = {};
 
 pages.home = () => `
 <section class="hero" aria-labelledby="home-title">${heroPic('coast', { pos: '50% 42%', eager: true })}
-<div class="wrap hero__body"><p class="kicker rise">Clean Green Guam, Tamuning</p>
+<div class="wrap hero__body">
 <h1 id="home-title" class="rise" style="--i:1">Onsite wastewater treatment, made for island living</h1>
 <p class="hero__lead rise" style="--i:2">We bring FujiClean Johkasou systems to Guam and Micronesia. They are NSF/ANSI certified, and the first one on Guam has been tested since 2010.</p>
 <p class="actions rise" style="--i:3"><a class="btn btn--leaf" href="${L('/contact/')}">Request a quote</a><a class="btn btn--glass" href="${L('/fujiclean-systems/')}">See how it works</a></p>
