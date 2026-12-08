@@ -7,8 +7,9 @@
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = new URL('..', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const OUT = join(ROOT, 'site');
 const J = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 const site = J('data/site.json');
